@@ -6,8 +6,8 @@
 
 /* Fonts are imported relative to this file, so Vite bundles them into the build:
    they ship with the site no matter how the public/ folder is copied. */
-@font-face { font-family: "Anton"; src: url("./fonts/anton-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Geist"; src: url("./fonts/Geist-Variable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Anton"; src: url("./grandline/fonts/anton-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("./grandline/fonts/Geist-Variable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 
 :root {
   --display: "Anton", Impact, "Arial Narrow", "Roboto Condensed", "sans-serif-condensed", sans-serif;
@@ -168,7 +168,13 @@ section[id], [id="gear-1"] { scroll-margin-top: var(--bar-h); }
 .chapter--2 .project { background: #1b0707; border-color: rgba(250, 250, 247, 0.6); }
 .chapter--2 .project-status { background: var(--red); color: var(--paper); border-color: var(--red); }
 .chapter--2 .project-stack li { background: rgba(250, 250, 247, 0.08); }
-
+.chapter--2 .btn--line { color: var(--paper); border-color: var(--paper); }
+.chapter--2 .btn--line:hover {
+  background: var(--gold);
+  color: var(--ink);
+  border-color: var(--gold);
+  box-shadow: 4px 4px 0 var(--red);
+}
 /* Gear 3 chapter: the giant, on paper with sky blue */
 .chapter--3 { background: linear-gradient(var(--sky-pale), var(--paper) 420px); }
 .chapter--3 .chapter-num { background: var(--sky); }
